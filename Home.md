@@ -2,7 +2,6 @@ Welcome to the **Oracle DBA** wiki!
 
 
 # Operational procedures
-  * [Connecting to ApoBank Network (Jump Servers)](https://github.dxc.com/AnalyticsDBSupport/ApoBank/wiki/Connecting-to-ApoBank-Network)
   * [Unix host acccess](https://github.dxc.com/AnalyticsDBSupport/ApoBank/wiki/Host-access-request)
   * [Openshift users recreation](https://github.dxc.com/AnalyticsDBSupport/ApoBank/wiki/Openshift-users-recreation)
   * [Daily ACP cloning UATACP02 and SITACP07](https://github.dxc.com/AnalyticsDBSupport/ApoBank/wiki/Daily-cloning-ACP-(UATACP02,SITACP07))
